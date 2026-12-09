@@ -1,8 +1,8 @@
 {
-  "version_code": 203,
-  "version_name": "1.0.203",
-  "url": "https://github.com/sa-forever-dist/sa-forever-releases/releases/download/v203/sa-forever-1.0.203-release-arm64.apk",
-  "size_bytes": 38732340,
-  "notes": "التحديث بيحفظ الملف في التنزيلات ويفتح المثبّت منه",
+  "version_code": 2204,
+  "version_name": "1.0.204",
+  "url": "https://github.com/sa-forever-dist/sa-forever-releases/releases/download/v204/sa-forever-1.0.204-release-arm64.apk",
+  "size_bytes": 38732608,
+  "notes": "تيكات لحظية، قائمة الرسالة والريأكشنات، إعدادات مرتبة بأقسام، استيراد الاستيكرات، ورجوع الـ GIF",
   "force": false
 }
